@@ -27,6 +27,8 @@ py -m uvicorn backend.main:app --reload
 
 Open http://127.0.0.1:8000 and Swagger at http://127.0.0.1:8000/docs.
 
+DEMO LINK: https://drive.google.com/file/d/124Ggeh6cAx3tnkMbycEbqG9H8x0GADf_/view?usp=sharing
+
 ## Usage
 
 1. Load the sample project.
