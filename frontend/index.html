@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SprintSense AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">S</span><div><strong>SprintSense</strong><small>AI</small></div></div>
+    <nav>
+      <button class="nav active" data-view="overview">Overview</button>
+      <button class="nav" data-view="planner">AI Planner</button>
+      <button class="nav" data-view="board">Task Board</button>
+      <button class="nav" data-view="calendar">Sprint Calendar</button>
+      <button class="nav" data-view="dependencies">Dependencies</button>
+      <button class="nav" data-view="activity">Agent Activity</button>
+      <button class="nav" data-view="reports">Reports</button>
+      <button class="nav" data-view="settings">Settings</button>
+    </nav>
+  </aside>
+  <main>
+    <header>
+      <div><p class="eyebrow">WORKSPACE</p><h1 id="pageTitle">Overview</h1></div>
+      <div class="actions">
+        <select id="projectSelector" aria-label="Select project"></select>
+        <button id="createProjectBtn" class="primary">Create Project</button>
+        <button id="sampleBtn" class="secondary">Load Sample Project</button>
+      </div>
+    </header>
+    <section id="view" class="view"></section>
+  </main>
+  <div id="toast" class="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
